@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Portfolio of Luigi Bugayong, QA Engineer specializing in telecommunications, VoIP, firmware, and smart-device testing.">
+<title>Luigi Bugayong | QA Engineer</title>
+<style>
+:root{--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf2ff;--muted:#a5b1c8;--line:#26334d;--accent:#7dd3fc;--accent2:#a78bfa;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b2850 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1020d9;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}
+nav{display:flex;gap:26px;align-items:center}nav a{font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px}
+.hero{padding:112px 0 92px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center;min-height:610px}
+.eyebrow{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,6vw,5.3rem);line-height:1.03;letter-spacing:-.055em;margin:18px 0 22px}
+h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));background-clip:text;color:transparent}
+.lead{font-size:1.15rem;color:var(--muted);max-width:670px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:750;border:1px solid var(--line);transition:.2s}.primary{background:linear-gradient(100deg,#38bdf8,#8b7cf6);color:#07111f;border:0}.btn:hover{transform:translateY(-2px)}
+.hero-card{background:linear-gradient(145deg,#182744,#111a2e);border:1px solid #ffffff18;border-radius:22px;padding:28px;box-shadow:0 24px 80px #0005}
+.orbit{width:100%;aspect-ratio:1;border-radius:18px;background:radial-gradient(circle at 50% 45%,#263e68,#121c33 68%);display:grid;place-items:center;position:relative;overflow:hidden}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #7dd3fc55;border-radius:50%;width:75%;height:75%;transform:rotate(-25deg)}.orbit:after{width:105%;height:42%;transform:rotate(42deg)}
+.initials{font-size:5rem;font-weight:900;letter-spacing:-.08em;color:#e7f5ff;z-index:1;text-shadow:0 0 40px #7dd3fc77}
+.card-caption{margin:20px 0 0;color:var(--muted);font-size:.9rem}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}.stat{background:#ffffff08;border-radius:12px;padding:13px}.stat b{display:block;font-size:1.15rem;color:var(--accent)}.stat small{color:var(--muted);font-size:.72rem}
+section{padding:82px 0;border-top:1px solid #ffffff0c}.section-head{max-width:720px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:linear-gradient(145deg,var(--panel),#0f1729);border:1px solid var(--line);border-radius:17px;padding:25px}.panel h3{margin:0 0 10px;font-size:1.12rem}.panel p{margin:0;color:var(--muted)}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tag{font-size:.8rem;color:#c8d8ef;background:#1c2a44;border:1px solid #314361;border-radius:999px;padding:6px 11px}
+.timeline{display:grid;gap:18px}.timeline-item{border-left:2px solid #426080;padding:4px 0 8px 23px;position:relative}.timeline-item:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);left:-6px;top:10px;box-shadow:0 0 0 5px #7dd3fc18}.meta{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.timeline-item h3{margin:4px 0}.timeline-item p,.timeline-item li{color:var(--muted)}.timeline-item ul{margin:10px 0 0;padding-left:20px}.experience-block{margin-top:22px;padding-top:18px;border-top:1px solid #26334d}.experience-block h4{margin:0 0 8px;color:#dceaff;font-size:1rem;letter-spacing:.01em}.experience-block ul{margin:8px 0 0;padding-left:20px}.experience-block li{margin:7px 0}.timeline-item>.tags{margin-top:24px}
+.project-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}.project{width:100%}.project{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px;transition:.2s}.project:hover{transform:translateY(-4px);border-color:#6285b4}.project-link{display:inline-flex;align-items:center;gap:7px;margin-top:18px;color:var(--accent);font-size:.88rem;font-weight:750}.project-link:hover{color:#fff}.project:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+.video-player{margin-top:18px}.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#050914;border:1px solid var(--line);border-radius:12px;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.video-tab{background:#1c2a44;border:1px solid #314361;color:#dbeafe;border-radius:8px;padding:7px 10px;font:inherit;font-size:.78rem;cursor:pointer}.video-tab[aria-pressed="true"]{background:#7dd3fc;color:#07111f;border-color:#7dd3fc;font-weight:800}.project-outlink{display:inline-flex;align-items:center;gap:7px;margin-top:16px;color:var(--accent);font-size:.88rem;font-weight:750}.project-outlink:hover{color:#fff}.project .number{color:var(--accent);font-weight:800;font-size:.8rem}.project h3{margin:8px 0}.project p{color:var(--muted);margin:0}
+.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease,background .25s ease}
+.skill:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 12px 32px #0006,0 0 18px #7dd3fc20;background:linear-gradient(145deg,#172943,#111b30)}
+.skill h3{font-size:1rem;transition:color .25s ease}
+.skill:hover h3{color:var(--accent)}
+.skill p{color:var(--muted);font-size:.92rem}
+@media(prefers-reduced-motion:reduce){.skill,.skill h3{transition:none}.skill:hover{transform:none}}
+.education{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.award{color:var(--accent);font-weight:750}
+.contact{background:linear-gradient(130deg,#172846,#171d39);border:1px solid #344565;border-radius:22px;padding:38px;display:flex;justify-content:space-between;gap:30px;align-items:center}.contact h2{font-size:2rem;margin:0 0 8px}.contact p{color:var(--muted);margin:0}
+footer{padding:28px 0;color:#7f8ca5;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:76px 0 65px;gap:35px;min-height:0}.hero-card{max-width:420px}.grid2{grid-template-columns:1fr}.skillgrid{grid-template-columns:1fr 1fr}nav{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 22px;background:#0b1020;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.contact,.education,.foot{flex-direction:column}.contact{padding:27px}section{padding:64px 0}}
+@media(max-width:430px){.skillgrid{grid-template-columns:1fr}.wrap{width:min(var(--max),calc(100% - 32px))}.statrow{grid-template-columns:1fr 1fr 1fr}.stat{padding:9px}.stat small{font-size:.65rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">LUIGI<span>.</span></a><button class="menu" id="menu" aria-label="Toggle navigation">Menu</button><nav id="nav"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+ <div><div class="eyebrow">Quality Assurance Engineer</div><h1>Building confidence<br>through <span>quality.</span></h1>
+ <p class="lead">I’m Luigi Miguel Bugayong, a QA Engineer with 3 years of experience in manual testing, firmware validation, communication testing, and network troubleshooting. I develop and execute test cases, manage regression activities, analyze technical issues, and coordinate testing efforts across team members.</p>
+ <div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="#contact">Get in touch</a></div></div>
+ <aside class="hero-card"><div class="orbit"><div class="initials">LB</div></div><p class="card-caption">Focused on reliable products, thoughtful testing, and continuous learning.</p><div class="statrow"><div class="stat"><b>3 yrs</b><small>QA experience</small></div><div class="stat"><b>VoIP</b><small>Core domain</small></div><div class="stat"><b>Firmware</b><small>Test exposure</small></div></div></aside>
+</div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious by nature.<br>Quality-minded by practice.</h2><p>I work across test planning, execution, regression, defect verification, and troubleshooting. My experience spans voice and telecom systems, connected cameras, and firmware-level testing. I value clear evidence, ownership, and collaboration with developers and fellow testers.</p></div>
+<div class="grid2"><article class="panel"><h3>How I approach QA</h3><p>I combine structured test execution with practical investigation—understanding expected behavior, checking edge cases, reproducing issues, and communicating results so teams can make informed decisions.</p></article><article class="panel"><h3>How I use AI</h3><p>I use AI as a supporting tool for research, productivity, and exploring ideas. Test decisions, validation, critical thinking, and accountability remain grounded in my own judgment.</p></article></div></div></section>
+<section id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">Career</div><h2>Professional experience</h2><p>Quality assurance experience in software, firmware, connected devices, and communication systems, with a focus on product reliability and end-to-end functionality.</p></div>
+<div class="timeline"><article class="timeline-item"><div class="meta">Software Quality Assurance Engineer · Nov 2023 – Present</div><h3>Software Quality Assurance Engineer — Sercomm Philippines Inc.</h3>
+<p>Contribute to product quality across the software and firmware development lifecycle, translating requirements into test scenarios, validating system behavior, investigating defects, and verifying fixes across different product platforms.</p>
+
+<div class="experience-block"><h4>Testing & product validation</h4><ul>
+<li>Conduct functional, regression, integration, system, and exploratory testing to assess product behavior, feature completeness, and overall reliability.</li>
+<li>Validate firmware, device functionality, connectivity, interoperability, and end-to-end user experiences across different configurations and operating conditions.</li>
+<li>Assess connected products from both user-facing and system-level perspectives, including interactions between devices, applications, networks, and backend services.</li>
+<li>Analyze test results, reproduce and investigate issues, verify corrections, and maintain clear test evidence and execution records.</li>
+</ul></div>
+
+<div class="experience-block"><h4>Connected devices & communication systems</h4><ul>
+<li>Work with IoT and camera-based products, evaluating device features, connectivity, firmware behavior, and communication with supporting systems.</li>
+<li>Perform communication and network-related validation, including checking service configurations, network settings, signaling behavior, and packet-level information against test requirements.</li>
+<li>Use command-line access and specialized test environments to support technical investigation, configuration checks, and troubleshooting across device and backend environments.</li>
+</ul></div>
+
+<div class="experience-block"><h4>Test management & collaboration</h4><ul>
+<li>Prepare, review, and execute test cases; document defects and evidence; track issues; and perform regression verification throughout project test cycles.</li>
+<li>Collaborate with QA peers and cross-functional teams on test reviews, technical investigations, execution updates, and release-related activities.</li>
+</ul></div>
+
+<div class="experience-block"><h4>Tools & technologies</h4>
+<p>JIRA, Zephyr, TestLink, Redmine, Google Partner Issue Tracker (Google proprietary), Linux, SSH, SIP Inspector, virtual machines, networking, VLAN configuration, and packet analysis.</p>
+</div>
+<div class="tags"><span class="tag">Functional Testing</span><span class="tag">Regression Testing</span><span class="tag">Integration Testing</span><span class="tag">System Testing</span><span class="tag">IoT & Connected Devices</span><span class="tag">Firmware QA</span><span class="tag">Network & Communication Testing</span><span class="tag">Defect Tracking</span></div>
+</article></div>
+</div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">Capabilities</div><h2>Tools & technical skills</h2><p>A practical toolkit built through hands-on product testing and collaboration.</p></div>
+<div class="skillgrid">
+ <article class="panel skill"><h3>Testing</h3><p>Software Development Cycle (SDLC), Software Testing Life Cycle (STLC), test planning and execution, manual testing, regression testing, firmware validation.</p></article>
+ <article class="panel skill"><h3>Telecom & VoIP</h3><p>SIP call flows, basic calling, call verification, SIP Inspector, packet/log review, device interoperability testing.</p></article>
+ <article class="panel skill"><h3>Issue & test management</h3><p>Jira, TestLink, Zephyr, Redmine, Google Partner Issue Tracker, bug tracking, test management, defect documentation.</p></article>
+ <article class="panel skill"><h3>Firmware & devices</h3><p>IoT and connected-device testing, firmware validation, communication testing, network troubleshooting.</p></article>
+ <article class="panel skill"><h3>Quality practices</h3><p>Test documentation, bug reproduction, fix verification, risk and blocker reporting, peer test-case review.</p></article>
+ <article class="panel skill"><h3>Professional strengths</h3><p>QA team coordination, task assignment, problem-solving, collaboration, Python, HTML, CSS, JavaScript, AI tools proficiency.</p></article>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects & testing experience</h2><p>A snapshot of product areas and programs I have supported.</p></div>
+<div class="project-grid">
+ <a class="project" href="https://www.softbank.jp/internet/sbhikari/" target="_blank" rel="noopener noreferrer" aria-label="View SoftBank Hikari BB Unit router product and setup information">
+  <div class="number">01 / TELECOMMUNICATIONS</div><h3>SoftBank Router & Voice (SIP)</h3>
+  <p>Tested SoftBank broadband router and voice-service functionality, including SIP calling, NOGA basic-call scenarios, VITE and MINT regression, and multiple VS5, VS6, and VS8 MS6 test cycles.</p>
+  <div class="tags"><span class="tag">Router</span><span class="tag">VoIP</span><span class="tag">SIP</span></div>
+  <span class="project-link">View SoftBank Hikari <span aria-hidden="true">↗</span></span>
+ </a>
+ <article class="project">
+  <div class="number">02 / SMART CAMERAS</div><h3>Google Nest Cameras & Doorbells</h3>
+  <p>Supported testing of Google Nest indoor cameras, outdoor cameras, and doorbells. Performed camera feature validation, investigated reported behavior, reproduced issues, and documented findings through issue-tracking workflows.</p>
+  <div class="tags"><span class="tag">Indoor Camera</span><span class="tag">Outdoor Camera</span><span class="tag">Doorbell</span></div>
+  <div class="video-player">
+   <div class="video-frame"><iframe id="googleProjectVideo" src="https://www.youtube-nocookie.com/embed/xFNVratdz7w?rel=0" title="Google Nest outdoor camera product video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+   <div class="video-tabs" aria-label="Choose Google Nest product video">
+    <button class="video-tab" type="button" data-video="xFNVratdz7w" data-title="Google Nest outdoor camera product video" aria-pressed="true">Outdoor</button>
+    <button class="video-tab" type="button" data-video="2RTVFTOh8vo" data-title="Google Nest indoor camera product video" aria-pressed="false">Indoor</button>
+    <button class="video-tab" type="button" data-video="XbrOEwWF_Fo" data-title="Google Nest doorbell product video" aria-pressed="false">Doorbell</button>
+   </div>
+  </div>
+  <a class="project-outlink" href="https://store.google.com/us/category/connected_home?hl=en-US" target="_blank" rel="noopener noreferrer">View Google Nest products <span aria-hidden="true">↗</span></a>
+ </article>
+ <a class="project" href="https://www.moultrie.com/" target="_blank" rel="noopener noreferrer" aria-label="View Moultrie trail cameras and hunting products">
+  <div class="number">03 / CAMERA FIRMWARE</div><h3>MOULTRIE Trail Cameras (PRADCO)</h3>
+  <p>Tested MOULTRIE trail-camera products under the PRADCO Outdoor Brands portfolio, designed for hunting and wildlife monitoring in wooded outdoor environments.</p>
+  <div class="tags"><span class="tag">Trail Camera</span><span class="tag">Wildlife Monitoring</span></div>
+  <span class="project-link">View MOULTRIE trail cameras <span aria-hidden="true">↗</span></span>
+ </a>
+ <a class="project" href="https://www.ubicquia.com/solutions/traffic-curb-management" target="_blank" rel="noopener noreferrer" aria-label="View Ubicquia's UbiScout product information">
+  <div class="number">04 / DEVICE FIRMWARE</div><h3>Ubicquia / UbiScout</h3>
+  <p>Supported UbiScout and connected-device validation, with experience across smart-camera functions and firmware-related test activities.</p>
+  <div class="tags"><span class="tag">Firmware QA</span><span class="tag">Troubleshooting</span></div>
+  <span class="project-link">View UbiScout product page <span aria-hidden="true">↗</span></span>
+ </a>
+</div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div class="eyebrow">Education</div><h2>Academic background</h2></div>
+<div class="panel education"><div><h3>Bachelor of Science in Computer Engineering</h3><p style="color:var(--muted);margin:5px 0 0">Bulacan State University, Malolos, Bulacan · Aug 2019 – Jun 2023<br>Developed an IoT-based Attendance and Health Monitoring System, recognized for innovation and practical application, and officially donated to a public school in Pampanga.</p></div><div class="award">Best Thesis Award</div></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Let's connect</div><h2>Have a project in mind?</h2><p>I'm open to connecting with QA professionals, recruiters, and teams building dependable products.<br><br><strong>Hagonoy, Bulacan, Philippines</strong> · <a href="tel:+639183526926">+63 918 352 6926</a> · <a href="mailto:luigi.bugayong.c@gmail.com">luigi.bugayong.c@gmail.com</a></p></div><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/luigimiguelbugayong/" target="_blank" rel="noopener">LinkedIn profile</a><a class="btn" href="mailto:luigi.bugayong.c@gmail.com">Email me</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Luigi Bugayong</span><span>Quality Assurance · Testing · Continuous Improvement</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const googleVideo=document.getElementById('googleProjectVideo');
+document.querySelectorAll('.video-tab').forEach(button=>button.addEventListener('click',()=>{
+  const videoId=button.dataset.video;
+  googleVideo.src='https://www.youtube-nocookie.com/embed/'+videoId+'?rel=0';
+  googleVideo.title=button.dataset.title;
+  document.querySelectorAll('.video-tab').forEach(tab=>tab.setAttribute('aria-pressed',String(tab===button)));
+}));
+</script>
+</body></html>
