@@ -1,11 +1,36 @@
-const menu=document.getElementById('menu'),nav=document.getElementById('nav');
-menu.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-document.getElementById('year').textContent=new Date().getFullYear();
-const googleVideo=document.getElementById('googleProjectVideo');
-document.querySelectorAll('.video-tab').forEach(button=>button.addEventListener('click',()=>{
-  const videoId=button.dataset.video;
-  googleVideo.src='https://www.youtube-nocookie.com/embed/'+videoId+'?rel=0';
-  googleVideo.title=button.dataset.title;
-  document.querySelectorAll('.video-tab').forEach(tab=>tab.setAttribute('aria-pressed',String(tab===button)));
-}));
+// Mobile navigation
+const menuButton = document.getElementById("menu");
+const navigation = document.getElementById("nav");
+
+menuButton.addEventListener("click", () => {
+    navigation.classList.toggle("open");
+});
+
+// Close the mobile menu after a section is selected.
+navigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+    });
+});
+
+// Update the copyright year automatically.
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Switch between the Google Nest product videos.
+const googleProjectVideo = document.getElementById("googleProjectVideo");
+const videoTabs = document.querySelectorAll(".video-tab");
+
+videoTabs.forEach((button) => {
+    button.addEventListener("click", () => {
+        const videoId = button.dataset.video;
+        const videoTitle = button.dataset.title;
+
+        googleProjectVideo.src = `https://www.youtube-nocookie.com/embed/${videoId}?rel=0`;
+        googleProjectVideo.title = videoTitle;
+
+        videoTabs.forEach((tab) => {
+            const isSelected = tab === button;
+            tab.setAttribute("aria-pressed", String(isSelected));
+        });
+    });
+});
